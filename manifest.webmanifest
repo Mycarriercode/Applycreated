@@ -1,0 +1,38 @@
+{
+  "id": "/Completeaivelan/",
+  "name": "Aranthangi Velaan Venthargal – Velaan AI",
+  "short_name": "Velaan AI",
+  "description": "வேளாண் வழிகாட்டுதல், Crop Doctor மற்றும் சந்தைத் தகவல்களுக்கான Velaan AI",
+  "lang": "ta",
+  "start_url": "/Completeaivelan/",
+  "scope": "/Completeaivelan/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff0f5",
+  "theme_color": "#176b35",
+  "categories": [
+    "education",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
